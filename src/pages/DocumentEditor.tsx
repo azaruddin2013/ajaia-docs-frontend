@@ -116,7 +116,7 @@ editor?.commands.setContent(documentData.content || '');
     return <div className="p-8">Document not found.</div>;
   }
 
-  const toolbarButton = (
+/*  const toolbarButton = (
     label: string,
     action: () => void,
     active = false
@@ -131,7 +131,7 @@ editor?.commands.setContent(documentData.content || '');
     >
       {label}
     </button>
-  );
+  );*/
 
   return (
     <div className="min-h-screen bg-slate-50">
